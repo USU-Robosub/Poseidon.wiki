@@ -77,3 +77,40 @@ These class and some of these methods have not yet been implemented because we l
 | sensors.getCompassDive() | None | Returns the vertical component of the compass reading. | |
 | sensors.getPingDirection() | None | Uses the hydrophones to triangulate the direction of the pinger. | |
 | sensors.getPingMagnitude() | None | Returns the average loudness of the pinger. | |
+
+#### PowerManagement
+
+| Ruby Code | Arguments | Function | Notes |
+| --- | --- | ---- | --- |
+| power.enableHeadlights() | None | Turns on the sub's forward lights | |
+| power.disableHeadlights() | None | Turns off the sub's forward lights | |
+| power.batteryPercent() | None | Returns the percentage of battery remaining. | |
+| power.reboot() | None | Reboots the entire sub's systems. | |
+| power.setLightTheme | Integer indicating the theme to use | Changes the LED pattern in the top hull. | |
+
+#### Vision
+
+| Ruby Code | Arguments | Function | Notes |
+| --- | --- | ---- | --- |
+| vision = Vision.new | None | Creates Vision object, initializes the cameras | Vision is a singleton. |
+| vision.getBallPosition | Three integers indicating the RGB color of the target ball. | Returns the position of the ball relative to the sub. | |
+| vision.getGatePosition() | None | Returns the position of the gate relative to the sub. | |
+| vision.getTrackPosition | Three integers indicating the RGB color of the track. | Returns the position of the submerged track relative to the sub. | |
+| vision.getTrackAngle | Three integers indicating the RGB color of the track. | Returns the angle of the submerged track relative to the sub's orientation. | |
+
+#### ClawController
+
+| Ruby Code | Arguments | Function | Notes |
+| --- | --- | ---- | --- |
+| claw = ClawController.new | None | Creates ClawController object | ClawController is a singleton. |
+| claw.extendClaw() | None | Extends the claw. | |
+| claw.retractClaw() | None | Retracts the claw. | |
+| claw.grab() | None | Grabs with the claw. | |
+| claw.release() | None | Opens the claw, releasing objects. | |
+
+#### WeaponsController
+
+| Ruby Code | Arguments | Function | Notes |
+| --- | --- | ---- | --- |
+| armed = WeaponsController.new | None | Creates WeaponsController object | WeaponsController is a singleton. |
+| armed.fireTorpedo() | None | Fires the torpedo. | |
