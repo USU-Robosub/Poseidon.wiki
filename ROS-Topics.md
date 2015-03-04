@@ -1,6 +1,0 @@
-Depth Manager
-
-
-Position Manager
-
-...
