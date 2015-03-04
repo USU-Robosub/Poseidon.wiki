@@ -33,7 +33,7 @@ I tend to commit whenever I finish a small to-do item, or a mental thought. It's
 
 If a Github branch is too far ahead by accident and really should be behind a few commits,  
 _git push git@github.com:USU-Robosub/Poseidon.git +e7e4eb58440e8d7009e406c8b86b0f91358c6e9f^:master_   
-can fix it. Replace the hex with the appropriate commit you want to revert to.
+can fix it. Replace the hex with the child of the commit that you want to revert to.
 
 Potentially helpful links:
 
