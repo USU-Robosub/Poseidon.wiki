@@ -1,5 +1,0 @@
-Hey everyone,
-
-The Mk II was engineered with such physical precision, it really is impressive. The Mk I was sort of hacked together and the software seems of the same caliber, and the bugs and messy code really have been slowing us down. I strongly propose that we try a different technique with the new sub. A new properly-engineered sub gives us the opportunity to write properly-engineered code.
-
-I propose that we should start by figuring out what exactly we need with the code and what exactly it is that we need to write. Our code should be supplemented by thorough unit tests that try to achieve close to 100% code coverage. This way we can be sure that our code works before we deploy it. All changes to the code should be synced with Github so that we can undo any mistakes that we make. I really want to avoid any hacks and an overall messy conglomeration of code. Let's see if we can properly engineer our code properly and organize it. Let's discuss changes and make sure things work with our system. That's what I'm asking for here.
