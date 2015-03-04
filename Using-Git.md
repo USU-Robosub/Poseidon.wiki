@@ -12,14 +12,14 @@ It's important to realize that in Git, there are no files, but rather that the s
 Branches are a neat concept in Git, and they are best thought of as a line or path of commits (changes). Branches can be remote (on Github) or local to your computer, or both. Currently there are two branches that we have to work with here. First is _master_, which is the branch that contains the basic Ruby, API, and driver code. **This is what most people will want to work on** as it doesn't contain any extraneous code. However, when you clone the repository, you will not be looking at this branch.
 
 **To switch to the _master_ branch, type**:   
-git checkout master
+_git checkout master_
 
 Which will create a local _master_ branch on your machine that reflects the remote _master_ branch on Github.
 
 We also have another branch, _remote-control_, that is based off of _master_ but also contains client-server code for remote control of the submarine. Changes in _master_ will be merged into _remote-control_, usually by Jesse.
 
 **If you are interested in working with the remote control code, switch to _remote-control_ branch, via:**   
-git checkout remote-control
+_git checkout remote-control_
 
 Finally, this is usually an advanced thing, but if you would like to make a new branch for something (such as OpenCV, hydrophones, cameras, etc) and don't want to disturb anyone else's work, you can make your own branch. You can see more about how to do this [on this guide](http://www.git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging).
 
