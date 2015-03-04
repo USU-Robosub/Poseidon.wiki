@@ -20,7 +20,7 @@ These methods are generally bug-free and should work as expected.
 
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
-| power = PowerManagement.new | None | Constructor, creates PowerManagement object. | PowerManagement is a singleton. |
+| power = PowerManagement.new | None | Constructor, creates instance. | This is a singleton. |
 | power.enableEngines() | None | Enables ESCs, allowing the motor to work | ThrustController methods called before this will have no effect. |
 | power.disableEngines() | None | Disables ESCs, killing the motors | ThrustController methods called after this will have no effect. |
 
@@ -32,7 +32,7 @@ These methods are new and are under development. Use with caution.
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
 | imu = IMUSensor.new | None | Constructor, creates IMUSensor object, initializes the IMU chip components. | Attempts to create two IMUSensors results in an error. |
-| power.readInteriorTemperature() | None | Returns interior air temperature. |  |
+| power.readTemperature() | None | Returns interior air temperature. |  |
 | power.readPressure() | None | Returns the pressure inside the sub. |  |
 | power.readSealevelPressure | altitudeMeters | Returns an estimation of water pressure. |  |
 | power.readAltitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
@@ -51,9 +51,9 @@ These methods are planned but are not in the API yet.
 
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
-| thrust.cutForwardEngines() | None | Stos the forward thrusters. | Equivalent to calling thrust.setForwardThrust(0) |
-| thrust.cutDiveEngines() | None | Stops the up/down thrusters | Equivalent to calling thrust.setDiveThrust(0) |
-| thrust.cutPanEngines() | None | Stops the left/right thrusters | Equivalent to calling thrust.setPanThrust(0) |
+| thrust.cutForwardEngines() | None | Stops the forward thrusters. | Equivalent to calling setForwardThrust(0) |
+| thrust.cutDiveEngines() | None | Stops the up/down thrusters | Equivalent to calling setDiveThrust(0) |
+| thrust.cutPanEngines() | None | Stops the left/right thrusters | Equivalent to calling setPanThrust(0) |
 
 #### Instruments
 
