@@ -28,3 +28,17 @@ Finally, this is usually an advanced thing, but if you would like to make a new 
 If you are working on a branch and would like to make your changes public to Github, it's pretty straightforward. First, do a _git pull_ to ensure that you're up-to-date with the remote code on that branch. If there are conflicts, they need to be resolved. Otherwise, you are now ready to commit. You can look through your changes with _git diff_ or _git diff <file>_ to remind yourself what you changed. Prepare them with _git add -A_, then commit with _git commit -m "fixed a bug"_ or whatever your changes were. Please use a short but relatively descriptive message so that everyone knows at a glance what changes were made. Then push your changes to Github with _git push_.
 
 I tend to commit whenever I finish a small to-do item, or a mental thought. It's usually one or two things, occasionally three. Commits are cheap, and its nice to see the accumulation of small changes as working code! If you have any questions, you can get in contact with Jesse.
+
+### Advanced and Technical
+
+If a Github branch is too far ahead by accident and really should be behind a few commits,  
+_git push git@github.com:USU-Robosub/Poseidon.git +e7e4eb58440e8d7009e406c8b86b0f91358c6e9f^:master_   
+can fix it. Replace the hex with the appropriate commit you want to revert to.
+
+Potentially helpful links:
+
+http://christoph.ruegg.name/blog/git-howto-revert-a-commit-already-pushed-to-a-remote-reposit.html   
+http://www.git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging   
+http://www.git-scm.com/book/ch3-5.html   
+https://stackoverflow.com/questions/4114095/revert-to-a-previous-git-commit   
+https://stackoverflow.com/questions/927358/how-to-undo-the-last-commit   
