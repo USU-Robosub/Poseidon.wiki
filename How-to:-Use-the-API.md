@@ -20,7 +20,7 @@ These methods are generally bug-free and should work as expected.
 
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
-| power = PowerManagement.new | None | Constructor, creates PowerManagement object. | Attempts to create two PowerManagements results in an error. |
+| power = PowerManagement.new | None | Constructor, creates PowerManagement object. | PowerManagement is a singleton. |
 | power.enableEngines() | None | Enables ESCs, allowing the motor to work | ThrustController methods called before this will have no effect. |
 | power.disableEngines() | None | Disables ESCs, killing the motors | ThrustController methods called after this will have no effect. |
 
