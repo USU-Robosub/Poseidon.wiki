@@ -1,17 +1,3 @@
-Welcome to the mk-proto wiki!
+Welcome to the Poseidon wiki!
 
-If you can't do it with just walking up to it. it needs more documentation.
-[Startup Instructions]
-
-[Coding Standard]
-
-[Software Structure]
-
-[Hardware Structure]
-
-
-[Suggested Coding Style for Future Development](https://github.com/USU-Robosub/mk-proto/wiki/Coding-Style;-Let's-do-this-properly)
-
-### Software
-
-[[ROS Topics]]
+You may be looking for the guide on how to use Git and how to make changes to this repository. You can find more information in the Git guide, available on the right.
