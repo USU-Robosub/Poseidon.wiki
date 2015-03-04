@@ -34,7 +34,7 @@ These methods are new and are under development. Use with caution.
 | imu = IMUSensor.new | None | Constructor, creates IMUSensor object, initializes the IMU chip components. | Attempts to create two IMUSensors results in an error. |
 | power.readTemperature() | None | Returns interior air temperature. |  |
 | power.readPressure() | None | Returns the pressure inside the sub. |  |
-| power.readSealevelPressure | altitudeMeters | Returns an estimation of water pressure. |  |
+| power.readSealevel | altitudeMeters | Returns an estimation of water pressure. |  |
 | power.readAltitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
 | power.readCompass() | None | Returns compass 3D angle in a C++ struct. |  |
 | power.getAcceleration() | None | Returns acceleration 3D vector in a C++ struct. |  |
