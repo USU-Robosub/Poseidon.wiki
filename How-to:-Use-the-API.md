@@ -1,0 +1,3 @@
+Unlike with our previous sub Gilligan, Poseidon organizes the software so that the high-level control code doesn't have to worry about low-level subtleties. Developers in Ruby don't have to worry about drivers, motor controls, or whether the communication protocols are initialized. It's all abstracted away. Therefore, Ruby developers have straightforward and easy methods at their disposal. These are:
+
+todo: numerate and describe methods here.
