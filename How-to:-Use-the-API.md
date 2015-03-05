@@ -32,17 +32,17 @@ These methods are new and are under development. Use with caution.
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
 | imu = IMUSensor.new | None | Constructor, creates IMUSensor object, initializes the IMU chip components. | Attempts to create two IMUSensors results in an error. |
-| power.readTemperature() | None | Returns interior air temperature. |  |
-| power.readPressure() | None | Returns the pressure inside the sub. |  |
-| power.readSealevel | altitudeMeters | Returns an estimation of water pressure. |  |
-| power.readAltitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
-| power.readCompass() | None | Returns compass 3D angle in a C++ struct. |  |
-| power.getAcceleration() | None | Returns acceleration 3D vector in a C++ struct. |  |
-| power.getGyro() | None | Returns gyroscope in a C++ struct. |  |
-| power.getTemp() | None | Returns an integer representing temperature inside the sub. |  |
-| power.ruby_Compass() | None | Returns a Rice array containing the 3D compass vector. |  |
-| power.ruby_Acceleration() | None | Returns a Rice array of the 3D acceleration vector. |  |
-| power.ruby_Gyro() | None | Returns a Rice array of the 3D gyroscope vector. |  |
+| imu.readTemperature() | None | Returns interior air temperature. |  |
+| imu.readPressure() | None | Returns the pressure inside the sub. |  |
+| imu.readSealevel | altitudeMeters | Returns an estimation of water pressure. |  |
+| imu.readAltitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
+| imu.readCompass() | None | Returns compass 3D angle in a C++ struct. |  |
+| imu.getAcceleration() | None | Returns acceleration 3D vector in a C++ struct. |  |
+| imu.getGyro() | None | Returns gyroscope in a C++ struct. |  |
+| imu.getTemp() | None | Returns an integer representing temperature inside the sub. |  |
+| imu.ruby_Compass() | None | Returns a Rice array containing the 3D compass vector. |  |
+| imu.ruby_Acceleration() | None | Returns a Rice array of the 3D acceleration vector. |  |
+| imu.ruby_Gyro() | None | Returns a Rice array of the 3D gyroscope vector. |  |
 
 ## Upcoming Calls
 These methods are planned but are not in the API yet.
