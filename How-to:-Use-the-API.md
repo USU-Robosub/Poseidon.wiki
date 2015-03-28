@@ -8,11 +8,11 @@ These methods are generally bug-free and should work as expected.
 | --- | --- | ---- | --- |
 | thrust = ThrustController.new | None | Constructor, creates ThrustController object, initializes the PWM drivers that control the motors. | Attempts to create two ThrustControllers results in an error. |
 | thrust.setForwardThrust | Float in [-1, 1] range | Sets the large forward thrusts to the given power. | Be aware that full power is very fast. |
-| thrust.setPanThrust | Float in [-1, 1] range | Sets the left/right thrusters to the given power. | Positive value will drift to the right. |
+| thrust.setStrafeThrust | Float in [-1, 1] range | Sets the left/right thrusters to the given power. | Positive value will drift to the right. |
 | thrust.setDiveThrust | Float in [-1, 1] range | Sets the vertical thrusters to the given power. | Positive value will submerge the sub. |
 | thrust.setYawThrust | Float in [-1, 1] range | Powers the left/right thrusters in opposite directions to turn the sub on its plane. | Positive argument is clockwise. |
 | thrust.accelerateForward | Float in [-1, 1] range, integer in [1, &infin;] range | Linearly accelerates the forward thrusters from 0 to the given thrust, in the given amount of seconds. | Second argument is optional, defaults to 2. |
-| thrust.acceleratePan | Float in [-1, 1] range, integer in [1, &infin;] range | Linearly accelerates the left/right thrusters from 0 to the given thrust, in the given amount of seconds. | Second argument is optional, defaults to 2. |
+| thrust.accelerateStrafe | Float in [-1, 1] range, integer in [1, &infin;] range | Linearly accelerates the left/right thrusters from 0 to the given thrust, in the given amount of seconds. | Second argument is optional, defaults to 2. |
 | thrust.accelerateDive | Float in [-1, 1] range, integer in [1, &infin;] range | Linearly accelerates the vertical thrusters from 0 to the given thrust, in the given amount of seconds. | Second argument is optional, defaults to 2. |
 | thrust.accelerateYaw | Float in [-1, 1] range, integer in [1, &infin;] range | Linearly accelerates yaw rotation, in the given amount of seconds. | Second argument is optional, defaults to 2. |
 
@@ -20,29 +20,34 @@ These methods are generally bug-free and should work as expected.
 
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
-| power = PowerManagement.new | None | Constructor, creates instance. | This is a singleton. |
-| power.enableEngines() | None | Enables ESCs, allowing the motor to work | ThrustController methods called before this will have no effect. |
-| power.disableEngines() | None | Disables ESCs, killing the motors | ThrustController methods called after this will have no effect. |
+| power = PowerController.new | None | Constructor, creates instance. | This is a singleton. |
+| power.turnOnESCs() | None | Enables ESCs, allowing the motor to work | ThrustController methods called before this will have no effect. |
+| power.turnOffESCs() | None | Disables ESCs, killing the motors | ThrustController methods called after this will have no effect. |
 
 ## Experimental Calls
 These methods are new and are under development. Use with caution.
 
-#### IMUSensor
+#### Sensors
 
 | Ruby Code | Arguments | Function | Notes |
 | --- | --- | ---- | --- |
-| imu = IMUSensor.new | None | Constructor, creates IMUSensor object, initializes the IMU chip components. | Attempts to create two IMUSensors results in an error. |
-| imu.readTemperature() | None | Returns interior air temperature. |  |
-| imu.readPressure() | None | Returns the pressure inside the sub. |  |
-| imu.readSealevel | altitudeMeters | Returns an estimation of water pressure. |  |
-| imu.readAltitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
-| imu.readCompass() | None | Returns compass 3D angle in a C++ struct. |  |
-| imu.getAcceleration() | None | Returns acceleration 3D vector in a C++ struct. |  |
-| imu.getGyro() | None | Returns gyroscope in a C++ struct. |  |
-| imu.getTemp() | None | Returns an integer representing temperature inside the sub. |  |
-| imu.ruby_Compass() | None | Returns a Rice array containing the 3D compass vector. |  |
-| imu.ruby_Acceleration() | None | Returns a Rice array of the 3D acceleration vector. |  |
-| imu.ruby_Gyro() | None | Returns a Rice array of the 3D gyroscope vector. |  |
+| dashboard = Sensors.new | None | Constructor, creates IMUSensor object, initializes the IMU chip components. | Attempts to create two Sensors results in an error. |
+| dashboard.temperatureA() | None | Returns interior air temperature. |  |
+| dashboard.temperatureB() | None | Returns an integer representing temperature inside the sub. |  |
+| dashboard.pressure() | None | Returns the pressure inside the sub. |  |
+| dashboard.sealevel | altitudeMeters | Returns an estimation of water pressure. |  |
+| dashboard.altitude | sealevelPressure | Returns a depth estimation. | sealevelPressure argument is optional. |
+| dashboard.compassX() | None | Returns compass X value. |  |
+| dashboard.compassY() | None | Returns compass Y value. |  |
+| dashboard.compassZ() | None | Returns compass Z value. |  |
+| dashboard.accelX() | None | Returns acceleration X value. |  |
+| dashboard.accelY() | None | Returns acceleration Y value. |  |
+| dashboard.accelZ() | None | Returns acceleration Z value. |  |
+| dashboard.gyroX() | None | Returns gyroscope X value. |  |
+| dashboard.gyroY() | None | Returns gyroscope Y value. |  |
+| dashboard.gyroZ() | None | Returns gyroscope Z value. |  |
+| dashboard.pingerDirection() | None | Returns a theta value where theta=0 represents 'forward'. |  |
+| dashboard.pingerMagnitude() | None | Returns a decimal value representing the proximity of the pinger. |  |
 
 ## Upcoming Calls
 These methods are planned but are not in the API yet.
