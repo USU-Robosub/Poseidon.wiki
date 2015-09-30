@@ -29,6 +29,8 @@ If you are working on a branch and would like to make your changes public to Git
 
 I tend to commit whenever I finish a small to-do item, or a mental thought. It's usually one or two things, occasionally three. Commits are cheap, and its nice to see the accumulation of small changes as working code! If you have any questions, you can get in contact with Jesse.
 
+**NOTE:** As of now, we are naming our branches as (*version number*)-stable and (*version number*)-test.  Any experimental code must be done in the test branch, and any approved changes that have passed a set of given test cases will be merged to the stable branch.  We will be updating this when more standard guidelines are developed.
+
 ### Advanced and Technical
 
 If a Github branch is too far ahead by accident and really should be behind a few commits,  
