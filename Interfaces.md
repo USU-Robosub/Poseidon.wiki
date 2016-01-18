@@ -1,0 +1,86 @@
+```C++
+class IThruster {
+public:
+  virtual void initialize() = 0;
+  virtual void thrust(int powerLevel) = 0;
+}
+```
+```C++
+class IThrustController {
+public:
+  virtual void goDirection(int forward, int strafe, int dive) = 0;
+  virtual void faceDirection(int yaw) = 0;
+}
+```
+```C++
+class IThrusterFactory {
+public:
+    virtual std::shared_ptr<IThruster> createLeftForwardThruster() = 0;
+    virtual std::shared_ptr<IThruster> createRightForwardThruster() = 0;
+    virtual std::shared_ptr<IThruster> createLeftStrafeThruster() = 0;
+    virtual std::shared_ptr<IThruster> createRightStrafeThruster() = 0;
+    virtual std::shared_ptr<IThruster> createForwardDiveThruster() = 0;
+    virtual std::shared_ptr<IThruster> createRearDiveThruster() = 0;
+};
+```
+```C++
+// Not Finalized
+class IAccelerometer {
+public:
+    virtual int16_t accel_X() = 0;
+    virtual int16_t accel_Y() = 0;
+    virtual int16_t accel_Z() = 0;
+    virtual int16_t gyro_X() = 0;
+    virtual int16_t gyro_Y() = 0;
+    virtual int16_t gyro_Z() = 0;
+    virtual float temp() = 0;
+    virtual void sleep() = 0;
+    virtual void awake() = 0;
+};
+```
+```C++
+// Not Finalized
+class ICompass {
+public:
+    virtual uint16_t X() = 0;
+    virtual uint16_t Y() = 0;
+    virtual uint16_t Z() = 0;
+};
+```
+```C++
+// Not Finalized
+class IPressureSensor {
+public:
+    virtual bool initialize(uint8_t mode) = 0;
+    virtual float readTemperature(void) = 0;
+    virtual int32_t readPressure(void) = 0;
+    virtual int32_t readSealevelPressure(float altitude_meters) = 0;
+    virtual float readAltitude(float sealevelPressure) = 0;
+};
+```
+```C++
+class Imu {
+public:
+  virtual void getForwardAccel() = 0;
+  virtual void getStrafeAccel() = 0;
+  virtual void getDiveAccel() = 0;
+  virtual void getForwardAngle() = 0;
+  virtual void getStrafeAngle() = 0;
+  virtual void getDiveAngle() = 0;
+}
+```
+```C++
+class IImuFactory {
+public:
+    virtual std::shared_ptr<IPressureSensor> createPressureSensor() = 0;
+    virtual std::shared_ptr<ICompass> createCompass() = 0;
+    virtual std::shared_ptr<IAccelerometer> createAccelerometer() = 0;
+};
+```
+```C++
+class PowerController {
+public:
+  virtual void turnOnEscs() = 0;
+  virtual void turnOffEscs() = 0;
+}
+```
