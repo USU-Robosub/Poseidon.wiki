@@ -78,7 +78,7 @@ public:
 };
 ```
 ```C++
-class PowerController {
+class IPowerController {
 public:
   virtual void turnOnEscs() = 0;
   virtual void turnOffEscs() = 0;
