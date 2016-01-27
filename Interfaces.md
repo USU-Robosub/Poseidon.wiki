@@ -8,8 +8,8 @@ public:
 ```C++
 class IThrustController {
 public:
-  virtual void goDirection(int forward, int strafe, int dive) = 0;
-  virtual void faceDirection(int yaw) = 0;
+  virtual void goDirection(float forward, float strafe, float dive) = 0;
+  virtual void faceDirection(float yaw) = 0;
 }
 ```
 ```C++
