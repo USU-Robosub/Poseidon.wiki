@@ -78,6 +78,13 @@ public:
 };
 ```
 ```C++
+class IPowerModule {
+public:
+  virtual void turnOnEscs() = 0;
+  virtual void turnOffEscs() = 0;
+}
+```
+```C++
 class IPowerController {
 public:
   virtual void turnOnEscs() = 0;
