@@ -99,3 +99,11 @@ public:
     virtual void error(const char message[]) = 0;
 }
 ```
+```C++
+class Headlights {
+private:
+    bool areOn;
+public:
+    void toggleLights();
+}
+```
