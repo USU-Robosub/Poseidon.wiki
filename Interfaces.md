@@ -101,8 +101,6 @@ public:
 ```
 ```C++
 class Headlights {
-private:
-    bool areOn;
 public:
     void toggleLights();
 }
