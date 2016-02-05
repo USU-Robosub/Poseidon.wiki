@@ -102,6 +102,6 @@ public:
 ```C++
 class IHeadlights {
 public:
-    void toggleLights();
+    virtual void toggleLights();
 }
 ```
