@@ -100,7 +100,7 @@ public:
 }
 ```
 ```C++
-class Headlights {
+class IHeadlights {
 public:
     void toggleLights();
 }
