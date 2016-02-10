@@ -24,15 +24,20 @@ public:
 };
 ```
 ```C++
+class IGyroscope {
+public:
+    virtual int16_t gyro_X() = 0;
+    virtual int16_t gyro_Y() = 0;
+    virtual int16_t gyro_Z() = 0;
+}
+```
+```C++
 // Not Finalized
 class IAccelerometer {
 public:
     virtual int16_t accel_X() = 0;
     virtual int16_t accel_Y() = 0;
     virtual int16_t accel_Z() = 0;
-    virtual int16_t gyro_X() = 0;
-    virtual int16_t gyro_Y() = 0;
-    virtual int16_t gyro_Z() = 0;
     virtual float temp() = 0;
     virtual void sleep() = 0;
     virtual void awake() = 0;
