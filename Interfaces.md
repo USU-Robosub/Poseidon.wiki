@@ -64,14 +64,13 @@ public:
 };
 ```
 ```C++
-class Imu {
+class ImuSensor {
 public:
-  virtual void getForwardAccel() = 0;
-  virtual void getStrafeAccel() = 0;
-  virtual void getDiveAccel() = 0;
-  virtual void getForwardAngle() = 0;
-  virtual void getStrafeAngle() = 0;
-  virtual void getDiveAngle() = 0;
+    virtual tuple<float,float,float> getAccel() = 0;
+    virtual tuple<float,float,float> getNormalVector() = 0;
+    virtual tuple<float,float,float> getOrientation() = 0;
+    virtual float getTemperature() = 0;
+    virtual float getPressure() = 0;
 }
 ```
 ```C++
