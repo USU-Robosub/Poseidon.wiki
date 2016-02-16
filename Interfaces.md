@@ -32,15 +32,10 @@ public:
 }
 ```
 ```C++
-// Not Finalized
 class IAccelerometer {
 public:
-    virtual int16_t accel_X() = 0;
-    virtual int16_t accel_Y() = 0;
-    virtual int16_t accel_Z() = 0;
-    virtual float temp() = 0;
-    virtual void sleep() = 0;
-    virtual void awake() = 0;
+    virtual tuple<float,float,float> getRawAcceleration() = 0;
+    virtual float getTemperature() = 0;
 };
 ```
 ```C++
@@ -66,11 +61,12 @@ public:
 ```C++
 class ImuSensor {
 public:
-    virtual tuple<float,float,float> getAccel() = 0;
+    virtual tuple<float,float,float> getAcceleration() = 0;
     virtual tuple<float,float,float> getNormalVector() = 0;
     virtual tuple<float,float,float> getOrientation() = 0;
     virtual float getTemperature() = 0;
     virtual float getPressure() = 0;
+    virtual void calibrate() = 0;
 }
 ```
 ```C++
