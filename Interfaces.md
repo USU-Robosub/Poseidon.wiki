@@ -24,6 +24,7 @@ public:
 };
 ```
 ```C++
+//Not Finalized
 class IGyroscope {
 public:
     virtual int16_t gyro_X() = 0;
@@ -66,7 +67,6 @@ public:
     virtual tuple<float,float,float> getOrientation() = 0;
     virtual float getTemperature() = 0;
     virtual float getPressure() = 0;
-    virtual void calibrate() = 0;
 }
 ```
 ```C++
