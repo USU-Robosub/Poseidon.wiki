@@ -24,12 +24,9 @@ public:
 };
 ```
 ```C++
-//Not Finalized
 class IGyroscope {
 public:
-    virtual int16_t gyro_X() = 0;
-    virtual int16_t gyro_Y() = 0;
-    virtual int16_t gyro_Z() = 0;
+    virtual tupple<float,float,float> getAngularAcceleration() = 0;
 }
 ```
 ```C++
@@ -40,23 +37,21 @@ public:
 };
 ```
 ```C++
-// Not Finalized
 class ICompass {
 public:
-    virtual uint16_t X() = 0;
-    virtual uint16_t Y() = 0;
-    virtual uint16_t Z() = 0;
+    virtual tuple<float,float,float> getHeading() = 0;
 };
 ```
 ```C++
-// Not Finalized
 class IPressureSensor {
 public:
-    virtual bool initialize(uint8_t mode) = 0;
-    virtual float readTemperature(void) = 0;
-    virtual int32_t readPressure(void) = 0;
-    virtual int32_t readSealevelPressure(float altitude_meters) = 0;
-    virtual float readAltitude(float sealevelPressure) = 0;
+    virtual int getPressure(void) = 0;
+};
+```
+```C++
+class ITempuratureSensor {
+public:
+    virtual float getTemperature(void) = 0;
 };
 ```
 ```C++
