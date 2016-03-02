@@ -70,6 +70,10 @@ public:
     virtual std::shared_ptr<IPressureSensor> createPressureSensor() = 0;
     virtual std::shared_ptr<ICompass> createCompass() = 0;
     virtual std::shared_ptr<IAccelerometer> createAccelerometer() = 0;
+    virtual std::shared_ptr<IGyroscope> createGyroscope() = 0;
+    virtual std::shared_ptr<ICompass> createCompass() = 0;
+    virtual std::shared_ptr<IPressureSensor> createPressureSensor() = 0;
+    virtual std::shared_ptr<ITemperatureSensor> createTemperatureSensor() = 0;
 };
 ```
 ```C++
