@@ -1,0 +1,1 @@
+Drivers are their own repository, separate from Poseidon. This means Poseidon will not use developmental versions of the Drivers module. As you update Drivers, there is no need to update Poseidon. When Drivers is released (its master branch is updated) then we will update Poseidon's sub module. To update the modules, `git module update` from the command line.
